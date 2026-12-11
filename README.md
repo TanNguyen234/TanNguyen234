@@ -89,6 +89,30 @@
       </p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/TanNguyen234/antigravity-browser-use">antigravity-browser-use — Real-Chrome CDP MCP</a></h4>
+      <p><sub>Token-compacting MCP wrapper &amp; Antigravity plugin attaching directly to logged-in Google Chrome over CDP (<code>--grant existing-profile</code>).</sub></p>
+      <ul>
+        <li><b>Token &amp; Tool Compaction:</b> Filters <code>63 → 21</code> browser tools and compacts <code>semantic_v2</code> snapshots (~75–85% smaller payloads).</li>
+        <li><b>Tab-Scoped Border &amp; Guardrails:</b> Auto-hides Win32 glass border on tab switch; 3-tier URL/domain <code>PreToolUse</code> gate.</li>
+      </ul>
+      <p>
+        <kbd>MCP</kbd> <kbd>Chrome CDP</kbd> <kbd>Node.js</kbd> <kbd>Cua Driver</kbd> <kbd>Win32 C#</kbd>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/TanNguyen234/antigravity-computer-use">antigravity-computer-use — Windows Desktop MCP</a></h4>
+      <p><sub>Hardened desktop GUI automation plugin over <code>cua-driver</code> with background UIA control, QuickJS batching, and zero <code>.exe</code> binaries in Git.</sub></p>
+      <ul>
+        <li><b>3-Tier Safety Gate:</b> Recursively blocks sensitive apps and dangerous shortcuts (<code>Win+R</code>, <code>Alt+F4</code>) even inside QuickJS <code>run_script</code>.</li>
+        <li><b>Auditable Overlay &amp; IME:</b> Auto-compiles C# Win32 border via <code>csc.exe</code>; built-in UWP/Electron/UniKey IME playbooks.</li>
+      </ul>
+      <p>
+        <kbd>MCP</kbd> <kbd>Windows UIA</kbd> <kbd>Node.js</kbd> <kbd>QuickJS</kbd> <kbd>C#</kbd>
+      </p>
+    </td>
+  </tr>
 </table>
 
 <details>
