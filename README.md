@@ -1,178 +1,155 @@
-<div align="center">
+# Nguyen Thanh Duy Tan
 
-<!-- THEME-ADAPTIVE HEADER TYPING SVG -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=3500&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=true&repeat=true&width=850&height=85&lines=Nguyen+Thanh+Duy+Tan+%7C+AI+Engineer;Production+RAG+%E2%80%A2+Multi-Agent+Systems+%E2%80%A2+Computer+Vision" />
-  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=3500&pause=1000&color=0969DA&center=true&vCenter=true&multiline=true&repeat=true&width=850&height=85&lines=Nguyen+Thanh+Duy+Tan+%7C+AI+Engineer;Production+RAG+%E2%80%A2+Multi-Agent+Systems+%E2%80%A2+Computer+Vision" />
-  <img alt="Typing SVG" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=3500&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=true&repeat=true&width=850&height=85&lines=Nguyen+Thanh+Duy+Tan+%7C+AI+Engineer;Production+RAG+%E2%80%A2+Multi-Agent+Systems+%E2%80%A2+Computer+Vision" />
-</picture>
+**AI Engineer** — *Hybrid RAG, Multi-Agent Systems, Computer Vision & MCP Tooling*
 
-<sub><b>Designing low-latency retrieval pipelines, autonomous multi-agent workflows, and multimodal vision/OCR systems.</b></sub>
-
-<br/><br/>
-
-<!-- CONTACT & STATUS BADGES -->
+[![Portfolio](https://img.shields.io/badge/Portfolio-nguyentan234.vercel.app-0969DA?style=flat-square&logo=vercel&logoColor=white)](https://nguyentan234.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-in%2Ftannguyen234-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tannguyen234)
 [![Email](https://img.shields.io/badge/Email-tanntd.2005%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:tanntd.2005@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-TanNguyen234-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/TanNguyen234)
-[![Location](https://img.shields.io/badge/Location-Ho_Chi_Minh_City,_VN-007ACC?style=flat-square&logo=googlemaps&logoColor=white)](#)
-[![Focus](https://img.shields.io/badge/Focus-RAG_%7C_AI_Agents_%7C_CV_%26_OCR-2EA043?style=flat-square)](#)
+[![Location](https://img.shields.io/badge/Ho_Chi_Minh_City-Vietnam-2EA043?style=flat-square)](#)
 
-</div>
-
----
-
-> [!IMPORTANT]
-> **Open to Opportunities:** Actively seeking **AI Engineer (Intern / Fresher)** opportunities in Ho Chi Minh City (or Remote). Dedicated to designing, building, and deploying scalable machine learning pipelines, intelligent retrieval systems, and end-to-end AI applications.
+> [!NOTE]
+> **Open to Opportunities:** Seeking **AI Engineer (Intern / Fresher)** roles in Ho Chi Minh City or Remote, and open to open-source collaborations on retrieval, evaluation, and MCP agent tooling.
 
 ---
 
-### Engineering Snapshot
+## Featured Systems (6 Pinned Flagships)
 
-```diff
-+ Hybrid RAG & Retrieval   : BAAI/bge-m3 + bge-reranker-v2-m3 (ONNX Runtime) | Qdrant Vector + SQLite FTS5
-+ Multi-Agent Workflows    : LangGraph state machines, structured tool calling, deterministic validation
-+ Vision, OCR & Audio AI   : YOLOv8/v11, SAM 2, PaddleOCR (120K+ synthetic Vi-Manga dataset), faster-whisper
-+ MLOps & Backend Systems  : FastAPI, Docker, LightGBM/XGBoost/CatBoost ensembles, Optuna, PostGIS/SQL
-```
+### AI & Machine Learning Systems
 
----
-
-### Featured Production & Research Repositories
-
-<!-- BENTO GRID 2x2 LAYOUT -->
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/TanNguyen234/VietLex-Tech-Spec">VietLex — Large-Scale Legal Hybrid RAG</a></h4>
-      <p><sub>Production-oriented Vietnamese legal retrieval engine indexing <b>518,255+ statutory documents</b> with strict citation grounding and zero-hallucination guardrails.</sub></p>
+      <h4><a href="https://github.com/TanNguyen234/VietLex-Tech-Spec">VietLex — Vietnamese Legal Hybrid RAG (V4)</a></h4>
+      <p><sub>Evidence-grounded legal research and Q&amp;A engine built for Vietnamese statutory retrieval with strict citation verification and guardrails.</sub></p>
       <ul>
-        <li><b>Hybrid Search:</b> Dense vector retrieval (<code>Qdrant</code> + <code>bge-m3</code>) fused with lexical search (<code>SQLite FTS5</code>).</li>
-        <li><b>Inference Optimization:</b> Cross-encoder reranking via <code>bge-reranker-v2-m3</code> accelerated on <code>ONNX Runtime</code>.</li>
+        <li><b>Hybrid Retrieval:</b> Dense <code>gemini-embedding-2</code> (1024d) + Sparse IDF on <code>Qdrant</code> V3 (<code>RRF + DBSF</code>) synced with <code>Supabase</code> RLS read-only.</li>
+        <li><b>Web RAG &amp; Guardrails:</b> 2-tier <code>Tavily</code> retrieval prioritizing <code>.gov.vn</code>, <code>NeMo Guardrails</code> (enforce), <code>citation_clause_guard</code>, 6-provider NDJSON streaming, and <code>.docx</code> redlining.</li>
       </ul>
-      <p>
-        <kbd>Python</kbd> <kbd>FastAPI</kbd> <kbd>Qdrant</kbd> <kbd>BGE-M3</kbd> <kbd>ONNX Runtime</kbd> <kbd>SQLite FTS5</kbd>
-      </p>
+      <p><sub><i>Scope: V4 passes local suite, Golden-50, and 31 real queries; research support tool, not legal advice.</i></sub></p>
+      <p><kbd>Python</kbd> <kbd>FastAPI</kbd> <kbd>Qdrant</kbd> <kbd>Supabase</kbd> <kbd>NeMo Guardrails</kbd></p>
     </td>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/TanNguyen234/CV-Review-System">Multi-Agent AI CV & JD Scoring System</a></h4>
-      <p><sub>Autonomous candidate evaluation pipeline that parses complex resume layouts, benchmarks against job descriptions, and generates actionable gap analysis.</sub></p>
+      <h4><a href="https://github.com/TanNguyen234/vaipe-medguard">VAIPE-MedGuard — Medication Safety Verification</a></h4>
+      <p><sub>Deep metric learning computer-vision pipeline preventing wrong-drug intake and unauthorized substitution without LLM reliance.</sub></p>
       <ul>
-        <li><b>Agentic Workflow:</b> Orchestrated specialized parser, rubric evaluator, and critic agents via <code>LangGraph</code>.</li>
-        <li><b>Structured Output:</b> Deterministic JSON schema scoring for technical skills, project depth, and ATS compatibility.</li>
+        <li><b>Architecture:</b> <code>DINOv2 ViT-Base</code> (518&times;518) with <code>SubCenter ArcFace</code> and <code>Multi-Exemplar k-NN</code> gallery banks.</li>
+        <li><b>Zero-Leakage &amp; Open-Set:</b> Group-aware split by Patient ID (<code>VAIPE_P_*</code>) and foreign pill interception across VAIPE Pill Crops (19,288 images), Prescriptions (1,173 docs), and ePillID.</li>
       </ul>
-      <p>
-        <kbd>LangGraph</kbd> <kbd>Multi-Agent</kbd> <kbd>Python</kbd> <kbd>Prompt Engineering</kbd> <kbd>FastAPI</kbd>
-      </p>
+      <p><sub><i>Scope: Research verification engine; not clinical validation or medical advice.</i></sub></p>
+      <p><kbd>PyTorch</kbd> <kbd>DINOv2</kbd> <kbd>ArcFace</kbd> <kbd>Metric Learning</kbd> <kbd>Computer Vision</kbd></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/TanNguyen234/End-to-End-Real-Time-Fraud-Detection-Pipeline">End-to-End Real-Time Fraud Detection</a></h4>
-      <p><sub>High-throughput financial anomaly detection pipeline engineered for extreme class imbalance and sub-second transaction scoring.</sub></p>
+      <h4><a href="https://github.com/TanNguyen234/finevent-nlp-finance">FinEvent — Financial Event &amp; Guidance Reasoning</a></h4>
+      <p><sub>Domain NLP pipeline extracting evidence-anchored corporate events and guidance revisions from authentic SEC EDGAR Form 8-K filings.</sub></p>
       <ul>
-        <li><b>Ensemble Modeling:</b> Gradient boosting pipeline (<code>LightGBM</code>, <code>XGBoost</code>, <code>CatBoost</code>) tuned with <code>Optuna</code>.</li>
-        <li><b>Production Pipeline:</b> Automated feature engineering, threshold calibration (PR-AUC optimization), and API serving.</li>
+        <li><b>Evidence Attribution:</b> Classifies 4 canonical event types with multi-metric arguments and exact character spans (<code>text[char_start:char_end]</code>) linked via SHA-256 provenance.</li>
+        <li><b>Revision Engine:</b> Pairwise temporal guidance comparison via 7-tuple identity matching, served with <code>FastAPI</code> + <code>React 18</code>.</li>
       </ul>
-      <p>
-        <kbd>LightGBM</kbd> <kbd>XGBoost</kbd> <kbd>CatBoost</kbd> <kbd>Optuna</kbd> <kbd>Scikit-Learn</kbd> <kbd>MLOps</kbd>
-      </p>
+      <p><kbd>Python</kbd> <kbd>FastAPI</kbd> <kbd>React 18</kbd> <kbd>NLP</kbd> <kbd>SEC EDGAR</kbd></p>
     </td>
     <td width="50%" valign="top">
-      <h4>Multimodal Vision, OCR & Speech Pipelines</h4>
-      <p><sub>Applied Deep Learning across synthetic document understanding, medical imaging, and low-latency voice synthesis.</sub></p>
+      <h4><a href="https://github.com/TanNguyen234/CV-Review-System">CV-Review-System — Multi-Agent CV Evaluation</a></h4>
+      <p><sub>Full-stack resume evaluation pipeline streaming real-time agent reasoning and structured rubric scores via Server-Sent Events (SSE).</sub></p>
       <ul>
-        <li><b>Vietnamese Manga OCR:</b> Generated <b>120,000+ synthetic text-in-wild images</b> with custom font/noise augmentation for <code>YOLOv8/v11</code> & <code>PaddleOCR</code>.</li>
-        <li><b>Real-Time Speech & Medical CV:</b> Chest X-ray abnormality grounding & Vietnamese Speech-to-Speech cloning (<code>faster-whisper</code> + <code>Silero VAD</code>).</li>
+        <li><b>Parallel LangGraph:</b> Orchestrates <code>pdf_processor</code>, <code>profiler</code>, <code>enrichment</code>, concurrent 3-phase assessors, <code>validator</code>, and <code>meta_evaluator</code>.</li>
+        <li><b>Production Controls:</b> Hybrid <code>Gemini</code>/<code>Qwen</code> LLM factory, rate-limit + AI spam gate, <code>MongoDB</code> Base64 storage, and Dockerized Web UI.</li>
       </ul>
-      <p>
-        <kbd>PyTorch</kbd> <kbd>YOLOv11</kbd> <kbd>SAM 2</kbd> <kbd>PaddleOCR</kbd> <kbd>OpenCV</kbd> <kbd>faster-whisper</kbd>
-      </p>
+      <p><kbd>LangGraph</kbd> <kbd>FastAPI</kbd> <kbd>SSE</kbd> <kbd>MongoDB</kbd> <kbd>Docker</kbd></p>
     </td>
   </tr>
+</table>
+
+### MCP & Agent Automation Tooling
+
+<table width="100%">
   <tr>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/TanNguyen234/antigravity-browser-use">antigravity-browser-use — Real-Chrome CDP MCP</a></h4>
       <p><sub>Token-compacting MCP wrapper &amp; Antigravity plugin attaching directly to logged-in Google Chrome over CDP (<code>--grant existing-profile</code>).</sub></p>
       <ul>
-        <li><b>Token &amp; Tool Compaction:</b> Filters <code>63 → 21</code> browser tools and compacts <code>semantic_v2</code> snapshots (~75–85% smaller payloads).</li>
-        <li><b>Tab-Scoped Border &amp; Guardrails:</b> Auto-hides Win32 glass border on tab switch; 3-tier URL/domain <code>PreToolUse</code> gate.</li>
+        <li><b>Token &amp; Tool Compaction:</b> Filters <code>63 &rarr; 21</code> browser tools and compacts <code>semantic_v2</code> DOM snapshots to minimize agent context overhead.</li>
+        <li><b>Guardrails &amp; Border:</b> Tab-scoped Win32 glass border on active tabs and 3-tier URL/domain <code>PreToolUse</code> safety gate.</li>
       </ul>
-      <p>
-        <kbd>MCP</kbd> <kbd>Chrome CDP</kbd> <kbd>Node.js</kbd> <kbd>Cua Driver</kbd> <kbd>Win32 C#</kbd>
-      </p>
+      <p><kbd>MCP</kbd> <kbd>Chrome CDP</kbd> <kbd>Node.js</kbd> <kbd>Cua Driver</kbd> <kbd>Win32 C#</kbd></p>
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/TanNguyen234/antigravity-computer-use">antigravity-computer-use — Windows Desktop MCP</a></h4>
-      <p><sub>Hardened desktop GUI automation plugin over <code>cua-driver</code> with background UIA control, QuickJS batching, and zero <code>.exe</code> binaries in Git.</sub></p>
+      <p><sub>Hardened Windows GUI automation plugin over <code>cua-driver</code> with background UIA control, QuickJS batching, and zero <code>.exe</code> binaries in Git.</sub></p>
       <ul>
-        <li><b>3-Tier Safety Gate:</b> Recursively blocks sensitive apps and dangerous shortcuts (<code>Win+R</code>, <code>Alt+F4</code>) even inside QuickJS <code>run_script</code>.</li>
-        <li><b>Auditable Overlay &amp; IME:</b> Auto-compiles C# Win32 border via <code>csc.exe</code>; built-in UWP/Electron/UniKey IME playbooks.</li>
+        <li><b>3-Tier Safety Gate:</b> Recursively blocks sensitive apps and dangerous shortcuts (<code>Win+R</code>, <code>Alt+F4</code>) including inside QuickJS <code>run_script</code>.</li>
+        <li><b>Auditable Overlay &amp; IME:</b> Auto-compiles C# Win32 border via <code>csc.exe</code>; built-in UWP, Electron, and UniKey IME input playbooks.</li>
       </ul>
-      <p>
-        <kbd>MCP</kbd> <kbd>Windows UIA</kbd> <kbd>Node.js</kbd> <kbd>QuickJS</kbd> <kbd>C#</kbd>
-      </p>
+      <p><kbd>MCP</kbd> <kbd>Windows UIA</kbd> <kbd>Node.js</kbd> <kbd>QuickJS</kbd> <kbd>C#</kbd></p>
     </td>
   </tr>
 </table>
 
+---
+
+## Selected Additional Engineering Work
+
+| Project | Domain | Engineering Summary | Stack |
+| :--- | :--- | :--- | :--- |
+| [**End-to-End-Fraud-Detection-Pipeline**](https://github.com/TanNguyen234/End-to-End-Fraud-Detection-Pipeline) | Tabular ML / API | FastAPI single &amp; batch (`<=100`) fraud scoring service powered by XGBoost on the ULB dataset (284,807 transactions) | `XGBoost`, `FastAPI`, `Docker` |
+| [**NEU-Surface-Defect-Detection**](https://github.com/TanNguyen234/NEU-Surface-Defect-Detection) | Industrial CV | CLI-first YOLOv11 steel surface defect pipeline on NEU-DET (VOC-to-YOLO conversion, EDA, training, inference) | `YOLOv11`, `OpenCV`, `Python` |
+| [**LLMGateway**](https://github.com/TanNguyen234/LLMGateway) | LLM Infra | OMNIGATE multi-provider LLM proxy router with observability, tracing, and container orchestration | `LiteLLM`, `Langfuse`, `Prometheus` |
+| [**VoxPersona**](https://github.com/TanNguyen234/VoxPersona) | Voice AI | Voice-first anime persona conversational pipeline with real-time speech synthesis and audio tooling | `Python`, `Speech`, `TTS` |
+| [**smart-pill-box**](https://github.com/TanNguyen234/smart-pill-box) | IoT / Healthcare | Smart medication adherence ecosystem: FastAPI backend, Flutter mobile app, and interactive 3D web simulator | `FastAPI`, `Flutter`, `Dart` |
+
+---
+
+## Core Technical Stack
+
+| Category | Technologies &amp; Frameworks |
+| :--- | :--- |
+| **AI / Deep Learning &amp; CV** | `PyTorch` · `DINOv2` · `ONNX Runtime` · `Ultralytics YOLOv11` · `XGBoost` · `Scikit-learn` · `OpenCV` |
+| **LLM, RAG &amp; Multi-Agent** | `LangGraph` · `Qdrant` · `Gemini Embedding 2` · `BAAI/bge-m3` · `NeMo Guardrails` · `Tavily` · `LiteLLM` |
+| **MCP &amp; Automation Tooling** | `Model Context Protocol (MCP)` · `Chrome DevTools Protocol` · `Windows UIA` · `Node.js` · `QuickJS` · `C# Win32` |
+| **Backend, Data &amp; MLOps** | `Python` · `FastAPI` · `Docker` · `Supabase / PostgreSQL` · `MongoDB` · `SQLite FTS5` · `Langfuse` · `Prometheus` |
+
+---
+
 <details>
-<summary><b>Architecture Diagram: Hybrid RAG & Multi-Agent Workflow (Mermaid)</b></summary>
+<summary><b>Architecture Snapshots: VietLex V4 Legal Hybrid RAG &amp; CV Multi-Agent Flow</b></summary>
 <br/>
 
 ```mermaid
 flowchart LR
-    A[User Query / Document] --> B{Query Router Agent}
-    B -->|Semantic Search| C[(Qdrant Vector DB\nbge-m3 1024-d)]
-    B -->|Exact Legal Citation| D[(SQLite FTS5\nBM25 Lexical Index)]
-    C --> E[Reciprocal Rank Fusion]
-    D --> E
-    E --> F[ONNX Cross-Encoder\nbge-reranker-v2-m3]
-    F --> G[Grounded LLM Generator]
-    G --> H{Hallucination & Citation Audit}
-    H -->|Verified| I[Structured Response]
-    H -->|Retry / Refine| B
+    Q["User Query"] --> IG["NeMo Input Guardrail (enforce)"]
+    IG --> GC{"GuardedAnswerCache"}
+    GC -- "Hit" --> OUT["Verified Answer + Citations"]
+    GC -- "Miss" --> V3["Gemini Embedding 2 + Qdrant V3 (RRF + DBSF) + Supabase RLS"]
+    V3 --> WEB["2-Tier Tavily Web RAG (.gov.vn priority)"]
+    WEB --> CG["Legal Effect Registry + Citation Clause Guard"]
+    CG --> OUT
 ```
+
+```mermaid
+flowchart LR
+    PDF["CV PDF"] --> P["pdf_processor -> profiler -> enrichment"]
+    P --> E1["phase2_eval (Foundational)"]
+    P --> E2["phase3_eval (Professional)"]
+    P --> E3["phase4_eval (Project)"]
+    E1 & E2 & E3 --> V["validator -> meta_evaluator -> SSE Stream"]
+```
+
+</details>
+
+<details>
+<summary><b>Academic Background</b></summary>
+<br/>
+
+* **B.S. in Information Technology &amp; Computer Science** — *Ho Chi Minh City University of Natural Resources and Environment (HCMUNRE)*
+* **Academic Merit Scholarship Recipient** (*Học bổng Khuyến học*)
+* **Selected Applied Work:** Headless academic document &amp; citation auditor, spatial flood-risk GIS modeling (`GDAL`, `Rasterio`, `PostGIS`), and Mathematics &amp; AI Academic Olympiad participation.
 
 </details>
 
 ---
 
-### Technical Stack & Tooling
-
-<table width="100%">
-  <tr>
-    <td width="25%"><b>Category</b></td>
-    <td width="75%"><b>Technologies & Frameworks</b></td>
-  </tr>
-  <tr>
-    <td><b>AI / Deep Learning</b></td>
-    <td>
-      <kbd>PyTorch</kbd> <kbd>ONNX Runtime</kbd> <kbd>Ultralytics YOLOv8/v11</kbd> <kbd>SAM 2</kbd> <kbd>LightGBM</kbd> <kbd>XGBoost</kbd> <kbd>CatBoost</kbd> <kbd>Optuna</kbd> <kbd>Scikit-learn</kbd>
-    </td>
-  </tr>
-  <tr>
-    <td><b>LLM, RAG & Agents</b></td>
-    <td>
-      <kbd>LangGraph</kbd> <kbd>Sentence-Transformers</kbd> <kbd>BAAI/bge-m3</kbd> <kbd>Qdrant</kbd> <kbd>SQLite FTS5</kbd> <kbd>BERTopic</kbd>
-    </td>
-  </tr>
-  <tr>
-    <td><b>Vision, Audio & OCR</b></td>
-    <td>
-      <kbd>OpenCV</kbd> <kbd>PaddleOCR</kbd> <kbd>EasyOCR</kbd> <kbd>faster-whisper</kbd> <kbd>Silero VAD</kbd> <kbd>FFmpeg</kbd>
-    </td>
-  </tr>
-  <tr>
-    <td><b>AI Serving & MLOps</b></td>
-    <td>
-      <kbd>Python</kbd> <kbd>FastAPI</kbd> <kbd>Docker</kbd> <kbd>PostgreSQL</kbd> <kbd>SQLite</kbd> <kbd>Linux</kbd>
-    </td>
-  </tr>
-</table>
-
----
-
-### GitHub Telemetry & Engineering Activity
+## GitHub Activity
 
 <div align="center">
 
@@ -188,21 +165,3 @@ flowchart LR
 </picture>
 
 </div>
-
-<details>
-<summary><b>Academic Background & Milestones</b></summary>
-<br/>
-
-* **B.S. in Information Technology & Computer Science** — *Ho Chi Minh City University of Natural Resources and Environment (HCMUNRE)*
-* **Academic Merit Scholarship Recipient** (*Học bổng Khuyến học*)
-* **Research & Competition Highlights:**
-  * Built a **200-page Headless Academic AI Text Detector & Citation Auditor** for `.docx` and `.pdf` theses.
-  * Conducted spatial flood-risk modeling and environmental GIS analysis across Central & South-Central Vietnam (`GDAL`, `Rasterio`, `PostGIS`).
-  * Mathematics & Artificial Intelligence Academic Olympiad participant.
-
-</details>
-
----
-
-> [!TIP]
-> **Let's Connect:** Always open to collaborations, technical exchanges, and discussing new opportunities in AI & software engineering. Feel free to connect via [**tanntd.2005@gmail.com**](mailto:tanntd.2005@gmail.com).
