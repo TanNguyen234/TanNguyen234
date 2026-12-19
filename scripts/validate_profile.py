@@ -12,14 +12,15 @@ README = ROOT / 'README.md'
 
 FLAGSHIP_REPOS = (
     'VietLex-Tech-Spec',
+    'meterread-vn',
     'vaipe-medguard',
-    'finevent-nlp-finance',
     'CV-Review-System',
     'antigravity-browser-use',
     'antigravity-computer-use',
 )
 
 ADDITIONAL_REPOS = (
+    'finevent-nlp-finance',
     'End-to-End-Fraud-Detection-Pipeline',
     'NEU-Surface-Defect-Detection',
     'LLMGateway',
@@ -116,7 +117,7 @@ def main() -> int:
         for issue in issues:
             print(f'FAIL: {issue}')
         return 1
-    print('PASS: Clean Engineering Hybrid README structure, HTML tags, links, and all 11 repository references')
+    print('PASS: Clean Engineering Hybrid README structure, HTML tags, links, and all 12 repository references')
     print('NOTE: live URLs and GitHub rendered layout are verified separately in Phase 6')
     return 0
 
