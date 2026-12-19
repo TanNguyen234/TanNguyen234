@@ -41,13 +41,13 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/TanNguyen234/finevent-nlp-finance">FinEvent — Financial Event &amp; Guidance Reasoning</a></h4>
-      <p><sub>Domain NLP pipeline extracting evidence-anchored corporate events and guidance revisions from authentic SEC EDGAR Form 8-K filings.</sub></p>
+      <h4><a href="https://github.com/TanNguyen234/meterread-vn">MeterRead-VN — Edge Water Meter OCR &amp; Field Ops</a></h4>
+      <p><sub>End-to-end two-stage vision pipeline &amp; offline-first field app catching decimal-shift billing errors and meter anomalies before closing the pit.</sub></p>
       <ul>
-        <li><b>Evidence Attribution:</b> Classifies 4 canonical event types with multi-metric arguments and exact character spans (<code>text[char_start:char_end]</code>) linked via SHA-256 provenance.</li>
-        <li><b>Revision Engine:</b> Pairwise temporal guidance comparison via 7-tuple identity matching, served with <code>FastAPI</code> + <code>React 18</code>.</li>
+        <li><b>Two-Stage Edge Vision:</b> Letterboxed <code>ResNet18-UNet</code> + 12-class decimal-aware <code>DualOrientCRNN</code> compressed to <b>19.7 MB Static QDQ INT8 ONNX</b> (<code>155 ms</code> median CPU, 1.73&times; faster than FP32).</li>
+        <li><b>Ablation &amp; Closed Loop:</b> Orientation head boosted Dryad val Exact-Match <code>91.68% &rarr; 95.21%</code>; wrapped in <code>FastAPI</code> + Web Audit Console + <code>Flutter</code> offline queue with active-learning export (<code>17 pytest</code>, <code>6 flutter test</code>).</li>
       </ul>
-      <p><kbd>Python</kbd> <kbd>FastAPI</kbd> <kbd>React 18</kbd> <kbd>NLP</kbd> <kbd>SEC EDGAR</kbd></p>
+      <p><kbd>PyTorch</kbd> <kbd>ONNX INT8</kbd> <kbd>FastAPI</kbd> <kbd>Flutter</kbd> <kbd>Computer Vision</kbd></p>
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/TanNguyen234/CV-Review-System">CV-Review-System — Multi-Agent CV Evaluation</a></h4>
@@ -92,6 +92,7 @@
 
 | Project | Domain | Engineering Summary | Stack |
 | :--- | :--- | :--- | :--- |
+| [**finevent-nlp-finance**](https://github.com/TanNguyen234/finevent-nlp-finance) | Financial NLP | SEC EDGAR Form 8-K event extraction &amp; guidance revision engine with exact character-span evidence &amp; SHA-256 provenance | `FastAPI`, `React 18`, `NLP` |
 | [**End-to-End-Fraud-Detection-Pipeline**](https://github.com/TanNguyen234/End-to-End-Fraud-Detection-Pipeline) | Tabular ML / API | FastAPI single &amp; batch (`<=100`) fraud scoring service powered by XGBoost on the ULB dataset (284,807 transactions) | `XGBoost`, `FastAPI`, `Docker` |
 | [**NEU-Surface-Defect-Detection**](https://github.com/TanNguyen234/NEU-Surface-Defect-Detection) | Industrial CV | CLI-first YOLOv11 steel surface defect pipeline on NEU-DET (VOC-to-YOLO conversion, EDA, training, inference) | `YOLOv11`, `OpenCV`, `Python` |
 | [**LLMGateway**](https://github.com/TanNguyen234/LLMGateway) | LLM Infra | OMNIGATE multi-provider LLM proxy router with observability, tracing, and container orchestration | `LiteLLM`, `Langfuse`, `Prometheus` |
